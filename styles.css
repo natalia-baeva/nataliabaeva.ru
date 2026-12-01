@@ -11,3 +11,5 @@
 @media(max-width:540px){.hero h1{font-size:34px}.section h2{font-size:32px}.tags span{font-size:16px;padding:10px 13px}}
 
 .pain-list{padding-left:24px;margin:12px 0 25px}.pain-list li{margin:0 0 12px;line-height:1.55}.services article{display:flex;flex-direction:column}.services article a{margin-top:auto;padding-top:10px}
+
+.service-benefits{padding-left:20px;margin:12px 0 18px}.service-benefits li{margin-bottom:11px;line-height:1.55}.services article h3{line-height:1.3}
